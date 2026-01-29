@@ -13,10 +13,7 @@
              }
         body { 
             background-color: #f4f4f4; 
-            color: #333; 
-        max-width:100% ;
-    }
-            
+            color: #333; }
        
         header { 
             display: flex;
@@ -47,7 +44,7 @@
 
       
         .hero {
-             background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('image/15.png'); 
+             background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); 
                 height: 400px;
                  background-size: cover; 
                  background-position: center;
@@ -137,57 +134,6 @@
         }
        
 
-
-        
-        .product-grid {
-            display: grid;
-             grid-template-columns: repeat(3,1fr);
-             padding: 2em;
-            gap: 3em;
-             margin-bottom: 5em;
-        }
-        .glass-card {
-            border-radius: 20px; 
-            padding: 2em;
-            border: 1px solid rgba(255,255,255,0.1);
-             backdrop-filter: blur(5px);
-            transition: 0.5s; 
-            position: relative;
-        }
-        .glass-card:hover { background: rgba(255,255,255,0.2); 
-            transform: translateY(-10px);
-         }
-        .glass-card img { 
-            width: 100%; 
-            border-radius: 15px; 
-            margin-bottom: 15px; 
-        }
-        
-        
-             .glc{
-                display: flex;
-                flex-direction: column;
-                justify-content: center;
-                align-items: center;
-                padding: 20%;
-             }
-             .glc span{
-                font-size:2em;
-                font-weight: bold;
-                color: green;
-                margin-bottom: 20px;
-             }
-              .fi-btn{
-                margin-top:20px;
-                font-size: 1.4em;
-                width:5em;
-                height: 1.5em;
-                border-radius: 25px;
-               cursor: pointer;
-      
-             
-              }
-             
        
 
         .contact-info {
@@ -215,7 +161,7 @@
              .cta-btn{
                 width: 45%;
                 height: 2.5em;
-                margin-left: 10em;
+                margin-left: 7em;
                 border-radius: 25px;
                 background-color: #fff;
                 color: black;
@@ -288,13 +234,97 @@
  cursor:pointer;
  transition:.3s;
 }
-.btn2:hover{background:var(--primary)}
+.scroll{
+  display:flex;
+  gap:30px;
+  padding:40px 20px;
+
+}
 
 
+.scroll-card{
+  min-width:260px;
+  background:#fff;
+  border-radius:16px;
+  box-shadow:0 8px 25px rgba(0,0,0,.08);
+  text-align:center;
+  transition:.4s;
+}
+.scroll-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 18px 40px rgba(0,0,0,.15);
+}
 
 
+.scroll-card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+  border-radius:16px 16px 0 0;
+}
+
+.scroll-card h1{
+  font-size:1.4rem;
+  color:#e67e22;
+  margin-top:12px;
+}
 
 
+.scroll-card h4{
+  font-size:1rem;
+  color:#555;
+  margin:6px 0 15px;
+  font-weight:500;
+}
+
+.scrolling{
+    display: flex;
+    margin: 2%;
+    height: 67vh;
+  overflow-y: hidden;
+  overflow-x: scroll;
+  scroll-behavior: smooth;
+  
+}
+.sc-1{
+    padding: 30px;
+}
+.sc-2{
+    background-color: #ffffff;
+  width: 300px;
+  height: 360px;
+  padding: 5%;
+}
+.sc-2:hover{
+    background-color: #ffffff;
+  transform: translateY(-10px);
+cursor: pointer;
+}
+.sc-2 img{
+width:270px;
+height:230px;
+border-radius: 25px;
+}
+.sc-2 img:hover{
+transform: scale(1.05);
+cursor: pointer;
+}
+.sc-2 h1{
+    color: rgb(81, 245, 5);
+}
+.sc-2 .scbtn{
+    font-weight: bold;
+    font-size: 1em;
+   margin: 2% 0% 0% 1%;
+  width: 10em;
+  height: 1.8em;
+  border-radius: 25px;
+  background-color: #ffffff;
+  cursor: pointer;
+}
+.scrolling::-webkit-scrollbar{
+    display: none;
+}
 
 
         footer {
@@ -304,17 +334,13 @@
               padding: 20px; 
               margin-top: 3rem;
              }
-
-
-
-
-        
+           
 @media (max-width: 768px) {
 
   header {
     flex-direction: column;
-    gap: 10px;
     text-align: center;
+    gap: 10px;
   }
 
   header h1 {
@@ -326,7 +352,7 @@
   }
 
   .hero {
-    height: 250px;
+    height: 260px;
     padding: 20px;
   }
 
@@ -347,14 +373,15 @@
 
   .filter-btn {
     width: auto;
-    padding: 8px 16px;
+    padding: 0 20px;
   }
 
-  .product-grid1,
-  .product-grid,
+  .product-grid1 {
+    grid-template-columns: 1fr;
+  }
+
   .grid2 {
     grid-template-columns: 1fr;
-    padding: 1em;
   }
 
   .card img,
@@ -362,28 +389,40 @@
     height: 180px;
   }
 
-  .glass-card {
-    padding: 1.5em;
+  .scroll {
+    overflow-x: auto;
+    padding: 20px 10px;
   }
 
-  .glc {
-    padding: 10%;
+  .scroll-card {
+    min-width: 220px;
   }
 
-  .glc span {
-    font-size: 1.5rem;
+  .scrolling {
+    height: auto;
+    padding-bottom: 2px;
+  }
+  .sc-1{
+    padding: 0px;
+  }
+  .sc-2 {
+    width: 240px;
+    height: auto;
   }
 
+  .sc-2 img {
+    width: 100%;
+    height: 180px;
+  }
 
   .section-for {
     flex-direction: column;
-    gap: 30px;
-    padding: 20px;
+    gap: 20px;
   }
 
   .map iframe {
     width: 100%;
-    height: 250px;
+    height: 300px;
   }
 
   .form-foot {
@@ -396,28 +435,12 @@
   }
 
   .cta-btn {
-    width: 90%;
+    width: 70%;
     margin-left: 0;
   }
 
   footer {
     font-size: 0.9rem;
-  }
-}
-
-@media (max-width: 480px) {
-
-  header h1 {
-    font-size: 1.5rem;
-  }
-
-  .hero h2 {
-    font-size: 1.5rem;
-  }
-
-  .btn,
-  .fi-btn {
-    width: 100%;
   }
 }
 
@@ -453,7 +476,7 @@
     
     <div class="product-grid1">
         <div class="card">
-        <img src="image/image.png" alt="shoe">
+            <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772" alt="Shoes">
             <h3>Sports Shoes</h3>
             <p>₹999</p>
           
@@ -461,14 +484,14 @@
 
         </div>
         <div class="card">
-            <img src="image/second.png" alt="Slippers">
+            <img src="https://images.unsplash.com/photo-1603808033192-082d6919d3e1" alt="Slippers">
             <h3>Leather Chappal</h3>
             <p>₹499</p>
         <button class="btn buy-btn" data-name="Leather Chappal" data-price="499">Buy </button>
 
         </div>
         <div class="card">
-            <img src="image/3.png" alt="Sneakers">
+            <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a" alt="Sneakers">
             <h3>White Sneakers</h3>
             <p>₹1,299</p>
           <button class="btn buy-btn" data-name="White Sneakers" data-price="1299">Buy </button>
@@ -483,7 +506,7 @@
 
   <div class="card2">
    <div class="badge">Best Seller</div>
-   <img src="image/5.png">
+   <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772">
    <div class="card-content1">
     <h3>Running Shoes</h3>
     <div class="price">₹999</div>
@@ -493,7 +516,7 @@
 
   <div class="card2">
    <div class="badge">New</div>
-   <img src="image/6.png">
+   <img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86">
    <div class="card-content1">
     <h3>Gym Shoes</h3>
     <div class="price">₹1,499</div>
@@ -503,7 +526,7 @@
 
   <div class="card2">
    <div class="badge">Trending</div>
-   <img src="image/7.png">
+   <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519">
    <div class="card-content1">
     <h3>Sports Sneakers</h3>
     <div class="price">₹1,299</div>
@@ -513,46 +536,31 @@
 
  </div>
 </section>
-   
-<div class="product-grid">
-    <div class="glass-card">
-        
-        <img src="image/8.png" alt="Shoe">
-        <h3>Air-Max Comfort</h3>
-        <p style="color: #94a3b8; font-size: 0.9rem; margin: 10px 0;">Perfect for daily running and gym.</p>
-        <div style="display: flex; justify-content: space-between; align-items: center;">
-           <div class="glc" >
-             <span >₹1,899</span> 
-            <button class="fi-btn" >Buy</button>
-           </div>
-        </div>
-    </div>
 
-    <div class="glass-card">
-        <img src="image/9.png" alt="Shoe">
-        <h3>Premium Loafers</h3>
-        <p style="color: #94a3b8; font-size: 0.9rem; margin: 10px 0;">Elegant design for formal meetings.</p>
-        <div style="display: flex; justify-content: space-between; align-items: center;">
-         <div class="glc">
-               <span>₹2,499</span>
-            <button class="fi-btn">Buy</button>
-         </div>
-        </div>
-    </div>
 
-    <div class="glass-card">
 
-        <img src="image/10.png" alt="Shoe">
-        <h3>Trendy Sneakers</h3>
-        <p style="color: #94a3b8; font-size: 0.9rem; margin: 10px 0;">The best choice for party wear.</p>
-        <div style="display: flex; justify-content: space-between; align-items: center;">
-           <div class="glc">
-             <span >₹1,299</span>
-            <button class="fi-btn" >Buy</button>
-           </div>
-        </div>
-    </div>
+<div class="scroll">
+  <div class="scroll-card">
+    <img src="image/second.png">
+    <h1>₹1600</h1>
+    <h4>Leather Shoes for Men</h4>
+  </div>
+  <div class="scroll-card">
+    <img src="image/3.png">
+    <h1>₹1600</h1>
+    <h4>Leather Shoes for Men</h4>
+  </div>
+  <div class="scroll-card">
+    <img src="image/8.png">
+    <h1>₹1600</h1>
+    <h4>Leather Shoes for Men</h4>
+  </div>
 </div>
+
+
+
+
+
 
 
     <div class="contact-info">
@@ -563,6 +571,69 @@
     </div>
 </div>
 
+<div class="scrolling">
+    <div class="sc-1">
+       <div class="sc-2">
+         <img src="image/10.png" alt="">
+        <h1>₹ 1699 </h1>
+        <button class="scbtn"> buy</button>
+       </div>
+    </div>
+    <div class="sc-1">
+          <div class="sc-2">
+         <img src="image/11.png" alt="">
+        <h1>₹ 1699 </h1>
+        <button class="scbtn"> buy</button>
+       </div>
+    </div>
+    <div class="sc-1">
+         <div class="sc-2">
+         <img src="image/12.png" alt="">
+        <h1>₹ 1699 </h1>
+        <button class="scbtn"> buy</button>
+       </div>
+    </div>
+    <div class="sc-1">
+        <div class="sc-2">
+         <img src="image/13.png" alt="">
+        <h1>₹ 1699 </h1>
+        <button class="scbtn"> buy</button>
+       </div>
+    </div>
+    <div class="sc-1">
+        <div class="sc-2">
+         <img src="image/14.png" alt="">
+        <h1>₹ 1699 </h1>
+        <button class="scbtn"> buy</button>
+       </div>
+    </div>
+    <div class="sc-1">
+         <div class="sc-2">
+         <img src="image/9.png" alt="">
+        <h1>₹ 1699 </h1>
+        <button class="scbtn"> buy</button>
+       </div>
+    </div>
+    <div class="sc-1">
+      
+         <div class="sc-2">
+         <img src="image/7.png" alt="">
+        <h1>₹ 1699 </h1>
+        <button class="scbtn"> buy</button>
+       </div>
+    </div>
+    <div class="sc-1">
+           <div class="sc-2">
+         <img src="image/3.png" alt="">
+        <h1>₹ 1699 </h1>
+        <button class="scbtn"> buy</button>
+       </div>
+    </div>
+</div>
+
+
+
+
 <div class="section-for">
     <div class="map">
         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d115293.1414399481!2d78.47988581335585!3d25.44124988748031!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397776d458ba7703%3A0x96e9cda55c3481ca!2sJhansi%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1769615868340!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
@@ -572,11 +643,13 @@
              <h1>Send us a Message</h1>
         <input type="text" name="name" placeholder="Your Name" required> <br><br>
         <input type="email" name="email" placeholder="Email Address" required><br> <br>
-        <textarea rows="4" name="textarea" placeholder="How can we help you?" required></textarea> <br> <br>
+        <textarea rows="4" name="textarea" placeholder="How can we help you?"required></textarea> <br> <br>
         <button class="cta-btn">Enquery REQUEST</button>
         </form>
     </div>
 </div>
+
+
 <footer>
     <p>&copy; 2026 Mayank Footwear Point. All Rights Reserved.</p>
 </footer>
@@ -602,6 +675,8 @@ Please order process bataiye.`;
     window.open(url, "_blank");
   });
 });
+
+
 
 
 </script>
